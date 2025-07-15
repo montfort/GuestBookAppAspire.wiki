@@ -21,7 +21,7 @@
         
     - Configuración para GitHub Codespaces
         
-- **[3. Primeros Pasos con.NET Aspire: Creando el Proyecto GuestBook](3.-Primeros_pasos)**
+- **[3. Primeros Pasos con.NET Aspire: Creando el Proyecto GuestBook](3.-Primeros-pasos)**
     
     - Creación de la Solución Base de Aspire
         
@@ -45,7 +45,7 @@
         
     - Implementación de la UI Web (`GuestBookApp.WebUI`)
         
-- **[5. Explicación del Funcionamiento Interno del Framework](5.-Explicación_funcionamiento)**
+- **[5. Explicación del Funcionamiento Interno del Framework](5.-Explicación-de-funcionamiento)**
     
     - Orquestación de Aplicaciones (App Host Orchestration)
         
