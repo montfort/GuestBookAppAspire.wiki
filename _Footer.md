@@ -1,4 +1,1 @@
----
-Actividad 2. Tutorial de tecnología / framework
-DESARROLLO DE APLICACIONES EN RED
-Por José Villaseñor Montfort
+Actividad 2 Tutorial de tecnología / framework  |  Desarrollo de Aplicaciones en Red  |  UNIR México  | José Villaseñor Montfort
