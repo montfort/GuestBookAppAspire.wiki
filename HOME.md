@@ -1,5 +1,22 @@
+## Desarrollo de aplicaciones en red
 
-- **[Tutorial: Desarrollo de Aplicaciones en Red con .NET Aspire](0.-Introducción)**
+### Actividad 2. Tutorial de tecnología / framework
+
+Presenta: **José Villaseñor Montfort**
+
+El objetivo principal de esta actividad es que el estudiante ponga en práctica los conceptos aprendidos a la hora de investigar y aprender una nueva tecnología en forma de framework, al igual que las que se le ofrecen en el temario.
+
+Con esta actividad, el estudiante tendrá que conseguir sintetizar el conocimiento útil para aprender y aplicar un framework de programación a la programación y resolución de problemas, a través de la elaboración de un tutorial sobre un framework dado.
+
+El framework seleccionado es **.NET Aspire**.
+
+![.NET Aspire logo](https://learn.microsoft.com/en-us/dotnet/aspire/assets/dotnet-aspire-logo-128.svg)
+
+---
+
+### Índice
+
+- **[Tutorial: Framework .NET Aspire](0.-Introducción)**
     
     - Introducción
         
