@@ -30,4 +30,4 @@ El framework seleccionado es **.NET Aspire**.
         
 - **[6. Conclusiones del Tutorial](6.-Conclusiones)**
                 
-- **[Apéndice A](7.-Apéndice-A): Configuración Detallada del `devcontainer.json`**
+- **[Apéndice A](7.-Apéndice-A)
