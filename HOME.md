@@ -1,5 +1,5 @@
 
-- **[Tutorial: Desarrollo de Aplicaciones en Red con .NET Aspire](0.-Introducción.md)**
+- **[Tutorial: Desarrollo de Aplicaciones en Red con .NET Aspire](0.-Introducción)**
     
     - Introducción
         
@@ -13,7 +13,7 @@
         
     - Observabilidad Integrada
         
-- **[2. Instalación de.NET Aspire](2.-Instalación.md)**
+- **[2. Instalación de.NET Aspire](2.-Instalación)**
     
     - Requisitos Previos Esenciales
         
@@ -21,7 +21,7 @@
         
     - Configuración para GitHub Codespaces
         
-- **[3. Primeros Pasos con.NET Aspire: Creando el Proyecto GuestBook](3.-Primeros_pasos.md)**
+- **[3. Primeros Pasos con.NET Aspire: Creando el Proyecto GuestBook](3.-Primeros_pasos)**
     
     - Creación de la Solución Base de Aspire
         
@@ -31,7 +31,7 @@
         
     - Primera Ejecución y el Dashboard de Aspire
         
-- **[4. Utilización del Framework: Construyendo el GuestBook](4.-Utilización.md)**
+- **[4. Utilización del Framework: Construyendo el GuestBook](4.-Utilización)**
     
     - Definición del Modelo de Datos (`GuestBookApp.Core`)
         
@@ -45,7 +45,7 @@
         
     - Implementación de la UI Web (`GuestBookApp.WebUI`)
         
-- **[5. Explicación del Funcionamiento Interno del Framework](5.-Explicación_funcionamiento.md)**
+- **[5. Explicación del Funcionamiento Interno del Framework](5.-Explicación_funcionamiento)**
     
     - Orquestación de Aplicaciones (App Host Orchestration)
         
@@ -59,7 +59,7 @@
         
     - Componentes de Integración de.NET Aspire
         
-- **[6. Conclusiones del Tutorial](6.-Conclusiones.md)**
+- **[6. Conclusiones del Tutorial](6.-Conclusiones)**
     
     - Recapitulación de Objetivos Cumplidos
         
