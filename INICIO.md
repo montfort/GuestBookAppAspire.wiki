@@ -64,9 +64,7 @@
     - Recapitulación de Objetivos Cumplidos
         
     - Alcance de.NET Aspire y Futuras Exploraciones
-        
-    - Consideraciones Finales y Próximos Pasos
-        
+                
 - **[Apéndice A](7_Apéndice_A.md): Configuración Detallada del `devcontainer.json`**
     
     - Archivo `devcontainer.json` Completo
