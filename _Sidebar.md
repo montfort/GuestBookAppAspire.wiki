@@ -1,1 +1,0 @@
-![Logo UNIR](https://upload.wikimedia.org/wikipedia/commons/d/df/Logo_UNIR.png)
