@@ -65,7 +65,7 @@
         
     - Alcance de.NET Aspire y Futuras Exploraciones
                 
-- **[Apéndice A](7.-Apéndice-A.md): Configuración Detallada del `devcontainer.json`**
+- **[Apéndice A](7.-Apéndice-A): Configuración Detallada del `devcontainer.json`**
     
     - Archivo `devcontainer.json` Completo
         
